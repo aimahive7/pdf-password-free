@@ -1,0 +1,30 @@
+{
+  "name": "pdf-password-free",
+  "version": "1.0.0",
+  "description": "Remove password protection from PDF files using JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "start": "node cli.js batch",
+    "server": "node server.js",
+    "cli": "node cli.js",
+    "batch": "node cli.js batch",
+    "test": "echo 'Testing PDF Password Free' && node cli.js help"
+  },
+  "keywords": [
+    "pdf",
+    "password",
+    "remove",
+    "unlock",
+    "encryption",
+    "decrypt"
+  ],
+  "author": "Shobha Medical Stores",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5-lts.1",
+    "pdf-lib": "^1.17.1",
+    "pdfkit": "^0.13.0",
+    "qpdf": "^1.1.1"
+  }
+}
